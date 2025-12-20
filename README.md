@@ -1,4 +1,5 @@
 **📊 Census Data Analysis Dashboard**
+
 An interactive Streamlit dashboard that analyzes census data and provides meaningful insights related to population, income, employment, taxation, education, and demographics.
 
 **🔗 Live App:**
@@ -8,6 +9,7 @@ An interactive Streamlit dashboard that analyzes census data and provides meanin
 *Priyanka Kondaiahgari*
 
 **🚀 Project Overview**
+
 This project allows users to upload a Census CSV file and explore various demographic and economic analyses using an intuitive, expandable dashboard interface.
 
 The application is designed to:
@@ -23,6 +25,7 @@ Study employment patterns
 Compare education and gender statistics
 
 **🛠️ Technologies Used**
+
 Python
 
 Streamlit
@@ -34,6 +37,7 @@ HTML & CSS (for background styling)
 Base64 encoding (for background image support)
 
 **📂 Project Structure**
+
 Streamlit_Dashboard/
 │
 ├── streamlit_code.py        # Main Streamlit application
@@ -41,7 +45,9 @@ Streamlit_Dashboard/
 ├── dataimage.jpg            # Background image
 ├── requirements.txt         # Required libraries
 └── README.md                # Project documentation
+
 **✨ Key Features & Analysis Sections**
+
 The dashboard includes 20+ interactive analyses, such as:
 
 * Senior citizens to be added in the next X years
@@ -87,6 +93,7 @@ The dashboard includes 20+ interactive analyses, such as:
 All analyses are displayed using expandable sections for a clean and user-friendly experience.
 
 **🎨 Background Image Support**
+
 The app uses Base64 image embedding to ensure the background image works correctly on:
 
 Streamlit Cloud
@@ -96,19 +103,25 @@ Local machines
 GitHub deployments
 
 **▶️ How to Run Locally**
+
 Clone the repository:
+
 git clone https://github.com/codebased-learning-priyanka/Streamlit_Dashboard.git
 
 Navigate to the project directory:
+
 cd Streamlit_Dashboard
 
 Install dependencies:
+
 pip install -r requirements.txt
 
 Run the Streamlit app:
+
 streamlit run streamlit_code.py
 
 **📊 Dataset Requirements**
+
 The uploaded CSV file should contain columns such as:
 
 Age
@@ -130,6 +143,7 @@ Citizen Ship
 Taxfilter status
 
 **📌 Use Cases**
+
 Academic projects
 
 Data analytics portfolios
@@ -141,6 +155,7 @@ Interview demonstrations
 Streamlit learning reference
 
 **⭐ Conclusion**
+
 This project demonstrates:
 
 Practical data analysis skills
