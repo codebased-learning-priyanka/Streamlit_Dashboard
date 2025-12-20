@@ -1,11 +1,34 @@
 import streamlit as st
 import pandas as pd
+import base64
 
 # --- Page Configuration ---
 st.set_page_config(page_title="Census Data Analysis", layout="wide")
+def set_bg_from_local(image_file):
+    with open(image_file, "rb") as f:
+        encoded = base64.b64encode(f.read()).decode()
+
+    st.markdown(
+        f"""
+        <style>
+        .stApp {{
+            background-image:
+                linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url("data:image/jpg;base64,{encoded}");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }}
+        </style>
+        """,
+        unsafe_allow_html=True
+    )
+
+set_bg_from_local("dataimage.jpg")
 
 # --- Title and Intro ---
-st.title("📊 Census Data Analysis Dashboard By Priyanka Kondaiahgari")
+st.title("📊 Census Data Analysis Dashboard")
+st.header("👩🏼‍💻 Designed and developed by Priyanka Kondaiahgari")
 st.write("Upload your Census CSV file and explore insights interactively with collapsible sections.")
 
 # --- File Uploader ---
